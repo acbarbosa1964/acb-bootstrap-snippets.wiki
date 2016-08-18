@@ -1,0 +1,8 @@
+Electricity is a Luxery. Before the conquest of what is now Burkina Faso by the French and other colonial powers during the late 19th century the country was ruled by various ethnic 
+			  groups including the Mossi kingdoms. After gaining independence from France in 1960, the country underwent many governmental changes.
+			  Historians debate the exact dates when Burkina Faso's many ethnic groups arrived. The Proto-Mossi arrived in the far eastern part of what is today Burkina Faso sometime between the 8th and 11th centuries,
+			   the Samo arrived around the 15th century, the Dogon lived in Burkina Faso's north and northwest regions until sometime in the 15th or 16th centuries, and many of the other ethnic 
+			  groups that make up the country's population arrived in the region during this time.During the Middle Ages the Mossi established several separate kingdoms including those of Tenkodogo, Yatenga, Gourma, Zandoma, and Ouagadougou.
+			  . Sometime between 1328 and 1338 Mossi warriors raided Timbuktu but the Mossi were defeated by Sonni Ali of Songhai at the Battle of Kobi in Mali in 1483.During the early 16th century the Songhai conducted many slave raids 
+			  into what is today Burkina Faso. During the 18th century the Gwiriko Empire was established at Bobo Dioulasso and ethnic groups such as the Dyan, Lobi, and Birifor settled along the Black Volta.Burkina Faso is a multilingual country. 
+			  An estimated 69 languages are spoken there,69 of which about 60 languages are indigenous.
